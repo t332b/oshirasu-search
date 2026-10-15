@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-10-01T04:26:22Z",
+  "updatedAt": "2026-10-15T03:26:25Z",
   "channel": "someru",
   "programs": [
+    {
+      "id": "someru-someru-20261009192020",
+      "title": "理論編（ノウハウ #64）「7ヶ月で17kg減。ダイエットの真髄を知る私が、必ずヤセる絶対法則を言うよ！」",
+      "url": "https://shirasu.io/t/someru/c/someru/p/20261009192020",
+      "thumbnail": "https://asset.shirasu.io/public/programs/someru-someru-20261009192020/thumbnail",
+      "broadcastAt": "2026-10-09T12:20:00.000Z",
+      "duration": "2:10:00",
+      "totalPlayTime": 7800,
+      "viewerPlanType": null,
+      "releaseState": "open",
+      "type": "理論編",
+      "genre": "ノウハウ",
+      "seriesNum": 64
+    },
     {
       "id": "someru-someru-20260930163650",
       "title": "シラスのトップページを見て何かに気づいた男が前のめりに倒れながらお届けするほぼ雑談に近い人気番組こと、おたよりコーナー #68",
