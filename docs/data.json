@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-10-15T03:26:25Z",
+  "updatedAt": "2026-11-01T04:39:42Z",
   "channel": "someru",
   "programs": [
+    {
+      "id": "someru-someru-20261030201538",
+      "title": "理論編（ノウハウ #61） 「考え方」㉗～”企画”を立てる初歩の訓練／フィクション全般の企画を考えるぞ編",
+      "url": "https://shirasu.io/t/someru/c/someru/p/20261030201538",
+      "thumbnail": "https://asset.shirasu.io/public/programs/someru-someru-20261030201538/thumbnail",
+      "broadcastAt": "2026-10-30T11:35:00.000Z",
+      "duration": "2:15:00",
+      "totalPlayTime": 8100,
+      "viewerPlanType": null,
+      "releaseState": "open",
+      "type": "理論編",
+      "genre": "ノウハウ",
+      "seriesNum": 61
+    },
+    {
+      "id": "someru-someru-20261017200727",
+      "title": "批評編（映画 #110） 「昨日公開！西川美和の新作『わたしの知らない子どもたち』は戦後日本を描けたか」",
+      "url": "https://shirasu.io/t/someru/c/someru/p/20261017200727",
+      "thumbnail": "https://asset.shirasu.io/public/programs/someru-someru-20261017200727/thumbnail",
+      "broadcastAt": "2026-10-17T11:35:00.000Z",
+      "duration": "2:20:00",
+      "totalPlayTime": 8400,
+      "viewerPlanType": null,
+      "releaseState": "open",
+      "type": "批評編",
+      "genre": "映画",
+      "seriesNum": 110
+    },
     {
       "id": "someru-someru-20261009192020",
       "title": "理論編（ノウハウ #64）「7ヶ月で17kg減。ダイエットの真髄を知る私が、必ずヤセる絶対法則を言うよ！」",
