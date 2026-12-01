@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-11-15T05:01:24Z",
+  "updatedAt": "2026-12-01T14:33:19Z",
   "channel": "someru",
   "programs": [
+    {
+      "id": "someru-someru-20261117204134",
+      "title": "批評編（映画 #111）「やっと見た！『ゴジラ-0.0』、なんと！全く意外なことに！前作よりいい作品になってた！」",
+      "url": "https://shirasu.io/t/someru/c/someru/p/20261117204134",
+      "thumbnail": "https://asset.shirasu.io/public/programs/someru-someru-20261117204134/thumbnail",
+      "broadcastAt": "2026-11-17T12:00:00.000Z",
+      "duration": "1:55:00",
+      "totalPlayTime": 6900,
+      "viewerPlanType": null,
+      "releaseState": "open",
+      "type": "批評編",
+      "genre": "映画",
+      "seriesNum": 111
+    },
     {
       "id": "someru-someru-20261030201538",
       "title": "理論編（ノウハウ #61） 「考え方」㉗～”企画”を立てる初歩の訓練／フィクション全般の企画を考えるぞ編",
